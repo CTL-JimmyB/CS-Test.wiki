@@ -23,7 +23,7 @@ Important Information
 
 Installation Process
 1. Search for DSA (IPS) in the Blueprint library. Then, click on DSA (IPS) 95 Install for RHEL 64bit Part 1.
-
+![](https://github.com/BP1.png)
  
  
 2. Click on the deploy blueprint button
